@@ -23,7 +23,6 @@ st.subheader('Descripción')
 st.text("El conjunto de datos de Uber Pickups registra solicitudes de viajes realizadas en diferentes zonas y horarios de la ciudad, permitiendo analizar patrones de demanda, horas pico, comportamiento de los usuarios y distribución geográfica de los viajes.")
 st.write("Marina Pérez Alvarado")
 
-st.text("El conjunto de datos ... ")
 
 # Crea un elemento de texto e informa al lector que los datos se están cargando.
 data_load_state = st.text('Cargando datos...')
